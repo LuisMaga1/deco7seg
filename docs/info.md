@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It takes the value from the 4 bits input and convert to a 7 segments display
 
 ## How to test
 
-Explain how to use your project
+Connect a 4 position switch in the ui_in(3,0) and a 7 segments display in ou_(6:0)
 
 ## External hardware
-
+Deep switch 
+7 segments display
 List external hardware used in your project (e.g. PMOD, LED display, etc), if any

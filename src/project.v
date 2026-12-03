@@ -20,7 +20,7 @@ module tt_um_deco7seg (
     reg [6:0]  seg;
     always @(*) 
         begin
-            case (ui_int [3:0])
+            case (ui_in [3:0])
                 4'd0: seg= 7'b0111111;
                 4'd1: seg= 7'b0000110;
                 4'd2: seg= 7'b1011011;
